@@ -7,7 +7,7 @@ some refinement in the pipeline, so check it out at your own risk.
 
 ## All Players
 
-## Enabling Homebrew Images
+### Enabling Homebrew Images
 
 By default the app **does not load external images** from homebrew scripts.
 
